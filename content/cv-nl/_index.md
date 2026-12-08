@@ -6,7 +6,7 @@ Draft: false
 
 _[English version](/cv/)_
 
-Ik ben Kubernetes-engineer met 4 jaar ervaring als full-stack developer. Ik heb de CKA, CKAD, KCSA en KCNA behaald en bereid me voor op de CKS om Kubestronaut te worden. Ik begon in 2025 met Kubernetes op één K3s-cluster. Sindsdien heb ik een homelab-cluster gebouwd met drie control-plane nodes en één worker node, en werk ik aan praktijkprojecten binnen het DevOps-programma van KubeCraft, met feedback van senior engineers.
+Ik ben Kubernetes-engineer met 4 jaar ervaring als full-stack developer. Ik heb de CKS, CKA, CKAD, KCSA en KCNA behaald, en ben daarmee Kubestronaut. Ik begon in 2025 met Kubernetes op één K3s-cluster. Sindsdien heb ik een homelab-cluster gebouwd met drie control-plane nodes en één worker node, en werk ik aan praktijkprojecten binnen het DevOps-programma van KubeCraft, met feedback van senior engineers.
 
 Mijn achtergrond in Java en Angular geeft me inzicht in hoe applicaties van binnenuit werken en wat het betekent om developer te zijn. Dat maakt me een betere engineer en helpt me de beste oplossingen te vinden voor het deployen van applicaties op Kubernetes.
 
@@ -25,13 +25,13 @@ Ik zoek een rol als Kubernetes- of Platform Engineer waarin ik productie-ervarin
 
 ## Certificaten
 
+- [CKS](https://www.credly.com/badges/655bd756-a1f9-42c3-8961-fcaef39650d0) — Certified Kubernetes Security Specialist
 - [CKA](https://www.credly.com/badges/42b48583-e987-4d04-830c-37731b747bbb) — Certified Kubernetes Administrator
 - [CKAD](https://www.credly.com/badges/dc72b82d-f473-491a-aba3-f879caa2485b) — Certified Kubernetes Application Developer
 - [KCSA](https://www.credly.com/badges/9c20b140-72de-4593-af48-025689f22a24) — Kubernetes and Cloud Native Security Associate
 - [KCNA](https://www.credly.com/badges/1d2b6127-d8d5-4b19-9839-b263337bc744) — Kubernetes and Cloud Native Associate
 - [DevOps Practitioner](https://www.credly.com/badges/caa2887e-d3e3-40bc-8084-fba7920fa4f8) — TWN DevOps Bootcamp
 - [AWS CCP](https://www.credly.com/badges/3e1d3967-0f7e-4a08-be25-f791fc13ab80) — AWS Certified Cloud Practitioner
-- CKS — gepland eind 2026 _(Kubestronaut)_
 
 ---
 

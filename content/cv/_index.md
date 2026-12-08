@@ -3,10 +3,9 @@ title: CV Hans ter Horst
 Date: 2025-10-01
 Draft: false
 ---
-
 _[Nederlandse versie](/cv-nl/)_
 
-I’m a Kubernetes engineer with 4 years of full-stack development experience. I hold the CKA, CKAD, KCSA, and KCNA, and I’m preparing for the CKS to become a Kubestronaut. I started with Kubernetes in 2025 on a single K3s cluster. Since then, I’ve built a homelab cluster with three control-plane nodes and one worker node, and I’ve taken on real-world projects through KubeCraft’s DevOps program, getting feedback from senior engineers.
+I’m a Kubernetes engineer with 4 years of full-stack development experience. I have the CKS, CKA, CKAD, KCSA, and KCNA, which makes me a Kubestronaut. I started with Kubernetes in 2025 on a single K3s cluster. Since then, I’ve built a homelab cluster with three control-plane nodes and one worker node, and I’ve taken on real-world projects through KubeCraft’s DevOps program, getting feedback from senior engineers.
 
 My background in Java and Angular helps me understand how applications work from the inside and what it means to be a developer. This makes me a better engineer and helps me find the best solutions for deploying applications on Kubernetes.
 
@@ -25,13 +24,13 @@ I’m looking for a Kubernetes or Platform Engineer role where I can build produ
 
 ## Certifications
 
+- [CKS](https://www.credly.com/badges/655bd756-a1f9-42c3-8961-fcaef39650d0) — Certified Kubernetes Security Specialist
 - [CKA](https://www.credly.com/badges/42b48583-e987-4d04-830c-37731b747bbb) — Certified Kubernetes Administrator
 - [CKAD](https://www.credly.com/badges/dc72b82d-f473-491a-aba3-f879caa2485b) — Certified Kubernetes Application Developer
 - [KCSA](https://www.credly.com/badges/9c20b140-72de-4593-af48-025689f22a24) — Kubernetes and Cloud Native Security Associate
 - [KCNA](https://www.credly.com/badges/1d2b6127-d8d5-4b19-9839-b263337bc744) — Kubernetes and Cloud Native Associate
 - [DevOps Practitioner](https://www.credly.com/badges/caa2887e-d3e3-40bc-8084-fba7920fa4f8) — TWN DevOps Bootcamp
 - [AWS CCP](https://www.credly.com/badges/3e1d3967-0f7e-4a08-be25-f791fc13ab80) — AWS Certified Cloud Practitioner
-- CKS — planned end of 2026 _(Kubestronaut)_
 
 ---
 
